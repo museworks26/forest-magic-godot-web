@@ -3,7 +3,7 @@ extends Node3D
 ## 物理ボディは使わず、毎物理フレームで敵との距離を測って命中判定する
 ## （高速移動でもすり抜けないようにするため）。
 
-const HIT_RADIUS := 0.85
+const HIT_RADIUS := 1.2
 const HIT_HEIGHT := 1.9
 
 var _start := Vector3.ZERO
@@ -64,6 +64,8 @@ func _physics_process(delta: float) -> void:
 			var from_pos := global_position
 			if is_instance_valid(_shooter):
 				from_pos = _shooter.global_position
+				if _shooter.has_method("register_gun_hit"):
+					_shooter.call("register_gun_hit")
 			enemy.call("take_damage", _damage, from_pos, 3.0)
 			queue_free()
 			return

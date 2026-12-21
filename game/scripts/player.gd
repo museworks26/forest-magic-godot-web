@@ -23,6 +23,10 @@ const GUN_COOLDOWN := 0.32
 const GUN_KNOCKBACK := 3.0
 const BULLET_SPEED := 48.0
 
+## 落下時の安全網：この高さ以下に落ちたら広場の中心へ戻す（速度もリセット）
+const RESPAWN_Y := -8.0
+const RESPAWN_POS := Vector3(0, 1.0, 0)
+
 const BulletScript := preload("res://scripts/bullet.gd")
 
 ## KayKitモデルが逆向きに見える場合は PI を入れる
@@ -37,7 +41,12 @@ var _action_timer := 0.0
 var _dodge_dir := Vector3.ZERO
 var _dodge_timer := 0.0
 var _gun_cooldown := 0.0
+var _gun_held := false ## 銃ボタンが押されている間 true（連射用）
 var _melee_timer := -1.0
+
+## HUD表示用カウンタ（touch_controls が読む）
+var shots_fired := 0
+var shots_hit := 0
 var _rig: Node3D
 var _flash_mesh: MeshInstance3D
 var _flash_timer := 0.0
@@ -80,10 +89,22 @@ func perform_melee() -> void:
 		_face_toward(near.global_position)
 	_melee_timer = MELEE_HIT_DELAY
 
+## 銃ボタンの押下状態をタッチUIから直接受ける。
+## 押した瞬間に必ず1発撃ち、押している間はクールダウン間隔で連射する。
+func set_gun_trigger(held: bool) -> void:
+	_gun_held = held
+	if held:
+		perform_ranged()
+
+## 弾が敵に命中したときに bullet.gd から呼ばれる（HUDカウンタ用）
+func register_gun_hit() -> void:
+	shots_hit += 1
+
 func perform_ranged() -> void:
 	if _gun_cooldown > 0.0 or _dodge_timer > 0.0:
 		return
 	_gun_cooldown = GUN_COOLDOWN
+	shots_fired += 1
 	if _action_timer <= 0.0:
 		_action_timer = 0.3
 		if anim and anim.has_animation("1H_Ranged_Shoot"):
@@ -181,6 +202,13 @@ func _input_direction() -> Vector3:
 	return (right.normalized() * iv.x + forward.normalized() * -iv.y)
 
 func _physics_process(delta: float) -> void:
+	# 安全網：広場の外などに落ちたら中心へ戻す（無限落下の防止）
+	if global_position.y < RESPAWN_Y:
+		global_position = RESPAWN_POS
+		velocity = Vector3.ZERO
+		_dodge_timer = 0.0
+		print("[SAFETY] player respawned (fell below y=%.1f)" % RESPAWN_Y)
+
 	if not is_on_floor():
 		velocity.y -= gravity * delta
 	else:
@@ -188,6 +216,9 @@ func _physics_process(delta: float) -> void:
 
 	_action_timer = max(_action_timer - delta, 0.0)
 	_gun_cooldown = max(_gun_cooldown - delta, 0.0)
+	# 銃ボタンを押している間は連射（クールダウンは perform_ranged 側で管理）
+	if _gun_held:
+		perform_ranged()
 	if _flash_timer > 0.0:
 		_flash_timer -= delta
 		if _flash_timer <= 0.0:

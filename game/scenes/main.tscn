@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3]
+[gd_scene load_steps=12 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/player.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/enemy.tscn" id="2"]
@@ -37,6 +37,9 @@ size = Vector3(90, 1, 90)
 [sub_resource type="BoxShape3D" id="GroundShape_1"]
 size = Vector3(90, 1, 90)
 
+[sub_resource type="BoxShape3D" id="WallShape_1"]
+size = Vector3(92, 8, 1)
+
 [node name="Main" type="Node3D"]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
@@ -56,6 +59,24 @@ mesh = SubResource("GroundMesh_1")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Ground"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 shape = SubResource("GroundShape_1")
+
+[node name="Bounds" type="StaticBody3D" parent="."]
+
+[node name="WallN" type="CollisionShape3D" parent="Bounds"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, -45.5)
+shape = SubResource("WallShape_1")
+
+[node name="WallS" type="CollisionShape3D" parent="Bounds"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 45.5)
+shape = SubResource("WallShape_1")
+
+[node name="WallE" type="CollisionShape3D" parent="Bounds"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 45.5, 4, 0)
+shape = SubResource("WallShape_1")
+
+[node name="WallW" type="CollisionShape3D" parent="Bounds"]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, -45.5, 4, 0)
+shape = SubResource("WallShape_1")
 
 [node name="Props" type="Node3D" parent="."]
 script = ExtResource("3")

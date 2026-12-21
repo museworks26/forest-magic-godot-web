@@ -5,6 +5,8 @@ extends CharacterBody3D
 const SPEED := 2.2
 const STOP_DISTANCE := 1.7
 const MAX_HP := 100
+## 落下時の安全網：この高さ以下に落ちたら出現位置へ戻す
+const RESPAWN_Y := -8.0
 
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 var hp := MAX_HP
@@ -21,9 +23,11 @@ var _flash_timer := 0.0
 var _knockback := Vector3.ZERO
 var _flash_mat: StandardMaterial3D
 var _meshes: Array = []
+var _spawn_pos := Vector3.ZERO
 
 func _ready() -> void:
 	add_to_group("enemy")
+	_spawn_pos = global_position
 	# 被弾点滅用マテリアル（全メッシュにオーバーレイする）
 	_flash_mat = StandardMaterial3D.new()
 	_flash_mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
@@ -72,6 +76,13 @@ func _set_flash(on: bool) -> void:
 		(m as MeshInstance3D).material_overlay = _flash_mat if on else null
 
 func _physics_process(delta: float) -> void:
+	# 安全網：広場の外などに落ちたら出現位置へ戻す（死亡中は対象外）
+	if not _dead and global_position.y < RESPAWN_Y:
+		global_position = _spawn_pos
+		velocity = Vector3.ZERO
+		_knockback = Vector3.ZERO
+		print("[SAFETY] %s respawned (fell below y=%.1f)" % [name, RESPAWN_Y])
+
 	if not is_on_floor():
 		velocity.y -= gravity * delta
 	else:
