@@ -1,9 +1,10 @@
-[gd_scene load_steps=10 format=3]
+[gd_scene load_steps=11 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/player.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/enemy.tscn" id="2"]
 [ext_resource type="Script" path="res://scripts/props.gd" id="3"]
 [ext_resource type="Script" path="res://scripts/touch_controls.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/camera_rig.gd" id="5"]
 
 [sub_resource type="ProceduralSkyMaterial" id="SkyMat_1"]
 sky_top_color = Color(0.25, 0.45, 0.75, 1)
@@ -70,3 +71,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.1, -10)
 
 [node name="TouchControls" type="CanvasLayer" parent="."]
 script = ExtResource("4")
+
+[node name="CameraRig" type="Node3D" parent="."]
+script = ExtResource("5")
+
+[node name="Pitch" type="Node3D" parent="CameraRig"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+rotation = Vector3(-0.62, 0, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraRig/Pitch"]
+spring_length = 12.5
+margin = 0.4
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig/Pitch/SpringArm3D"]
+fov = 68.0
