@@ -1,0 +1,57 @@
+name: Fix base64-encoded files
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decode base64 files
+        run: |
+          python3 - <<'PY'
+          import base64, os, re
+          fixed = []
+          for root, dirs, files in os.walk('.'):
+              parts = root.split(os.sep)
+              if '.git' in parts or '.github' in parts:
+                  continue
+              for f in files:
+                  p = os.path.join(root, f)
+                  data = open(p, 'rb').read()
+                  try:
+                      text = data.decode('ascii')
+                  except Exception:
+                      continue
+                  compact = ''.join(text.split())
+                  if not compact or len(compact) % 4 != 0:
+                      continue
+                  if not re.fullmatch(r'[A-Za-z0-9+/]+={0,2}', compact):
+                      continue
+                  try:
+                      dec = base64.b64decode(compact, validate=True)
+                  except Exception:
+                      continue
+                  if dec == data:
+                      continue
+                  open(p, 'wb').write(dec)
+                  fixed.append(p)
+          print('fixed:', fixed)
+          PY
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to fix"
+          else
+            git commit -m "Decode base64-encoded files"
+            git push
+          fi
