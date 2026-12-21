@@ -1,1 +1,55 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIEZldGNoIHRoZSBDQzAgYmluYXJ5IGFzc2V0cyB0aGF0IGFyZSBpbnRlbnRpb25hbGx5IG5vdCBzdG9yZWQgaW4gdGhpcyByZXBvLgojIFNvdXJjZXMgYW5kIGxpY2Vuc2VzIGFyZSBkb2N1bWVudGVkIGluIEFTU0VUUy5tZC4Kc2V0IC1ldW8gcGlwZWZhaWwKY2QgIiQoZGlybmFtZSAiJDAiKS8uLiIKCkFEVj0iaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0theUtpdC1HYW1lLUFzc2V0cy9LYXlLaXQtQ2hhcmFjdGVyLVBhY2stQWR2ZW50dXJlcy0xLjAvNjcyMDc0YjczYmEyNzY4NzZhMTllODgxNmVjZGM1MjQxODE3YWI0Ny9hZGRvbnMva2F5a2l0X2NoYXJhY3Rlcl9wYWNrX2FkdmVudHVyZXMiClNLRT0iaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL0theUtpdC1HYW1lLUFzc2V0cy9LYXlLaXQtQ2hhcmFjdGVyLVBhY2stU2tlbGV0b25zLTEuMC8xNWI2MmI5YmFkMTIyZjcyOTI2YzEwZmIxNGQ2MjJjNzM4MTlmYTU0L2FkZG9ucy9rYXlraXRfY2hhcmFjdGVyX3BhY2tfc2tlbGV0b25zIgoKbWtkaXIgLXAgZ2FtZS9hc3NldHMvY2hhcmFjdGVycyBnYW1lL2Fzc2V0cy9lbmVtaWVzIGdhbWUvYXNzZXRzL25hdHVyZSBnYW1lL2Fzc2V0cy93ZWFwb25zCgpjdXJsIC1mc1NMICIkQURWL0NoYXJhY3RlcnMvZ2x0Zi9LbmlnaHQuZ2xiIiAtbyBnYW1lL2Fzc2V0cy9jaGFyYWN0ZXJzL0tuaWdodC5nbGIKY3VybCAtZnNTTCAiJFNLRS9DaGFyYWN0ZXJzL2dsdGYvU2tlbGV0b25fTWluaW9uLmdsYiIgLW8gZ2FtZS9hc3NldHMvZW5lbWllcy9Ta2VsZXRvbl9NaW5pb24uZ2xiCmN1cmwgLWZzU0wgIiRBRFYvQXNzZXRzL2dsdGYvc3dvcmRfMWhhbmRlZC5iaW4iIC1vIGdhbWUvYXNzZXRzL3dlYXBvbnMvc3dvcmRfMWhhbmRlZC5iaW4KY3VybCAtZnNTTCAiJEFEVi9Bc3NldHMvZ2x0Zi9rbmlnaHRfdGV4dHVyZS5wbmciIC1vIGdhbWUvYXNzZXRzL3dlYXBvbnMva25pZ2h0X3RleHR1cmUucG5nCgojIEtlbm5leSBOYXR1cmUgS2l0IDIuMSAoQ0MwKSwgcGlubmVkIGFyY2hpdmUgKyBjaGVja3N1bSBmcm9tIEFTU0VUUy5tZAp0bXA9IiQobWt0ZW1wIC1kKSIKdHJhcCAncm0gLXJmICIkdG1wIicgRVhJVApjdXJsIC1mc1NMICJodHRwczovL2tlbm5leS5ubC9tZWRpYS9wYWdlcy9hc3NldHMvbmF0dXJlLWtpdC8zN2FjMzhhMzdiLTE2Nzc2OTg5Mzkva2VubmV5X25hdHVyZS1raXQuemlwIiAtbyAiJHRtcC9uYXR1cmUuemlwIgplY2hvICJmYTc5NzRhMGQzNDJiZmU2M2MzODY2NGJhOWY4ZWMxYTRhYWI4ZWEyNWYwOTliZGM1Njg3MGUzMzU4OGM0ZDlkICAkdG1wL25hdHVyZS56aXAiIHwgc2hhMjU2c3VtIC1jIC0KdW56aXAgLXEgIiR0bXAvbmF0dXJlLnppcCIgLWQgIiR0bXAvbmF0dXJlIgoKZm9yIG5hbWUgaW4gZmxvd2VyX3B1cnBsZUEgZmxvd2VyX3JlZEEgZmxvd2VyX3llbGxvd0EgZ3Jhc3NfbGFyZ2UgbG9nIFwKICBtdXNocm9vbV9yZWQgbXVzaHJvb21fcmVkR3JvdXAgbXVzaHJvb21fdGFuIHBsYW50X2J1c2ggcGxhbnRfYnVzaExhcmdlIFwKICByb2NrX2xhcmdlQSByb2NrX3NtYWxsQSByb2NrX3NtYWxsVG9wQSBzdG9uZV9zbWFsbEEgc3R1bXBfcm91bmQgXAogIHRyZWVfZGVmYXVsdCB0cmVlX2RldGFpbGVkIHRyZWVfZmF0IHRyZWVfb2FrIHRyZWVfcGluZVRhbGxBOyBkbwogIHNyYz0iJChmaW5kICIkdG1wL25hdHVyZSIgLW5hbWUgIiRuYW1lLmdsYiIgLXByaW50IC1xdWl0KSIKICBpZiBbIC16ICIkc3JjIiBdOyB0aGVuIGVjaG8gIm1pc3NpbmcgbmF0dXJlIGFzc2V0OiAkbmFtZS5nbGIiID4mMjsgZXhpdCAxOyBmaQogIGNwICIkc3JjIiAiZ2FtZS9hc3NldHMvbmF0dXJlLyRuYW1lLmdsYiIKZG9uZQoKZWNobyAiYXNzZXRzIGZldGNoZWQ6IgpmaW5kIGdhbWUvYXNzZXRzIC10eXBlIGYgISAtbmFtZSAnKi5pbXBvcnQnIHwgc29ydAo=
+#!/usr/bin/env bash
+# Fetch the CC0 binary assets that are intentionally not stored in this repo.
+# Sources and licenses are documented in ASSETS.md.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+ADV="https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures"
+SKE="https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0/15b62b9bad122f72926c10fb14d622c73819fa54/addons/kaykit_character_pack_skeletons"
+
+mkdir -p game/assets/characters game/assets/enemies game/assets/nature game/assets/weapons
+
+curl -fsSL "$ADV/Characters/gltf/Knight.glb" -o game/assets/characters/Knight.glb
+curl -fsSL "$SKE/Characters/gltf/Skeleton_Minion.glb" -o game/assets/enemies/Skeleton_Minion.glb
+curl -fsSL "$ADV/Assets/gltf/sword_1handed.bin" -o game/assets/weapons/sword_1handed.bin
+curl -fsSL "$ADV/Assets/gltf/knight_texture.png" -o game/assets/weapons/knight_texture.png
+
+# Kenney Nature Kit 2.1 (CC0). The old pinned media URL
+# (kenney.nl/media/pages/assets/nature-kit/37ac38a37b-.../kenney_nature-kit.zip)
+# is dead: it now 302-redirects to the asset's HTML page, so curl -f fails
+# with 403. Kenney's site now hands out a signed, expiring download URL via
+# its download-link endpoint, which requires the session cookies set by the
+# asset page plus an XHR header. The zip bytes are unchanged, so the pinned
+# SHA-256 below still verifies.
+tmp="$(mktemp -d)"
+trap 'rm -rf "$tmp"' EXIT
+
+UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
+ASSET_PAGE="https://kenney.nl/assets/nature-kit"
+
+curl -fsSL -A "$UA" -c "$tmp/cookies.txt" "$ASSET_PAGE" -o "$tmp/nature-kit.html"
+DLID="$(grep -oE "data-download-id='[0-9a-f]+'" "$tmp/nature-kit.html" | head -n 1 | sed "s/^data-download-id='//; s/'$//")"
+if [ -z "$DLID" ]; then echo "could not find download id on $ASSET_PAGE" >&2; exit 1; fi
+
+DLJSON="$(curl -fsSL -A "$UA" -b "$tmp/cookies.txt" \
+  -H "X-Requested-With: XMLHttpRequest" -H "Referer: $ASSET_PAGE" \
+  "https://kenney.nl/download-link/$DLID")"
+# JSON looks like: {"url":"https:\/\/kenney.nl\/download\/...?expires=..."}
+DLURL="$(printf '%s' "$DLJSON" | sed -n 's/.*"url":"\([^"]*\)".*/\1/p' | sed 's/\\//g')"
+if [ -z "$DLURL" ]; then echo "could not obtain signed download URL" >&2; exit 1; fi
+
+curl -fsSL -A "$UA" -b "$tmp/cookies.txt" "$DLURL" -o "$tmp/nature.zip"
+echo "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d  $tmp/nature.zip" | sha256sum -c -
+unzip -q "$tmp/nature.zip" -d "$tmp/nature"
+
+for name in flower_purpleA flower_redA flower_yellowA grass_large log \
+  mushroom_red mushroom_redGroup mushroom_tan plant_bush plant_bushLarge \
+  rock_largeA rock_smallA rock_smallTopA stone_smallA stump_round \
+  tree_default tree_detailed tree_fat tree_oak tree_pineTallA; do
+  src="$(find "$tmp/nature" -name "$name.glb" -print -quit)"
+  if [ -z "$src" ]; then echo "missing nature asset: $name.glb" >&2; exit 1; fi
+  cp "$src" "game/assets/nature/$name.glb"
+done
+
+echo "assets fetched:"
+find game/assets -type f ! -name '*.import' | sort
