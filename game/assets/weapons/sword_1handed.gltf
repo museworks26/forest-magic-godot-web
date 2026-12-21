@@ -1,1 +1,137 @@
-ewogICAgImFzc2V0IiA6IHsKICAgICAgICAiZ2VuZXJhdG9yIiA6ICJLaHJvbm9zIGdsVEYgQmxlbmRlciBJL08gdjMuNC41MCIsCiAgICAgICAgInZlcnNpb24iIDogIjIuMCIKICAgIH0sCiAgICAic2NlbmUiIDogMCwKICAgICJzY2VuZXMiIDogWwogICAgICAgIHsKICAgICAgICAgICAgIm5hbWUiIDogIlNjZW5lIiwKICAgICAgICAgICAgIm5vZGVzIiA6IFsKICAgICAgICAgICAgICAgIDAKICAgICAgICAgICAgXQogICAgICAgIH0KICAgIF0sCiAgICAibm9kZXMiIDogWwogICAgICAgIHsKICAgICAgICAgICAgIm1lc2giIDogMCwKICAgICAgICAgICAgIm5hbWUiIDogInN3b3JkXzFoYW5kZWQiCiAgICAgICAgfQogICAgXSwKICAgICJtYXRlcmlhbHMiIDogWwogICAgICAgIHsKICAgICAgICAgICAgImRvdWJsZVNpZGVkIiA6IHRydWUsCiAgICAgICAgICAgICJuYW1lIiA6ICJrbmlnaHRfdGV4dHVyZSIsCiAgICAgICAgICAgICJwYnJNZXRhbGxpY1JvdWdobmVzcyIgOiB7CiAgICAgICAgICAgICAgICAiYmFzZUNvbG9yVGV4dHVyZSIgOiB7CiAgICAgICAgICAgICAgICAgICAgImluZGV4IiA6IDAKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAibWV0YWxsaWNGYWN0b3IiIDogMCwKICAgICAgICAgICAgICAgICJyb3VnaG5lc3NGYWN0b3IiIDogMC41CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICBdLAogICAgIm1lc2hlcyIgOiBbCiAgICAgICAgewogICAgICAgICAgICAibmFtZSIgOiAiQ3ViZS4xMTgzOSIsCiAgICAgICAgICAgICJwcmltaXRpdmVzIiA6IFsKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICAiYXR0cmlidXRlcyIgOiB7CiAgICAgICAgICAgICAgICAgICAgICAgICJQT1NJVElPTiIgOiAwLAogICAgICAgICAgICAgICAgICAgICAgICAiVEVYQ09PUkRfMCIgOiAxLAogICAgICAgICAgICAgICAgICAgICAgICAiTk9STUFMIiA6IDIKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICJpbmRpY2VzIiA6IDMsCiAgICAgICAgICAgICAgICAgICAgIm1hdGVyaWFsIiA6IDAKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgXQogICAgICAgIH0KICAgIF0sCiAgICAidGV4dHVyZXMiIDogWwogICAgICAgIHsKICAgICAgICAgICAgInNhbXBsZXIiIDogMCwKICAgICAgICAgICAgInNvdXJjZSIgOiAwCiAgICAgICAgfQogICAgXSwKICAgICJpbWFnZXMiIDogWwogICAgICAgIHsKICAgICAgICAgICAgIm1pbWVUeXBlIiA6ICJpbWFnZS9wbmciLAogICAgICAgICAgICAibmFtZSIgOiAia25pZ2h0X3RleHR1cmUiLAogICAgICAgICAgICAidXJpIiA6ICJrbmlnaHRfdGV4dHVyZS5wbmciCiAgICAgICAgfQogICAgXSwKICAgICJhY2Nlc3NvcnMiIDogWwogICAgICAgIHsKICAgICAgICAgICAgImJ1ZmZlclZpZXciIDogMCwKICAgICAgICAgICAgImNvbXBvbmVudFR5cGUiIDogNTEyNiwKICAgICAgICAgICAgImNvdW50IiA6IDM1OCwKICAgICAgICAgICAgIm1heCIgOiBbCiAgICAgICAgICAgICAgICAwLjI1MTcyNTkxMjA5NDExNjIsCiAgICAgICAgICAgICAgICAxLjQwOTQ5NTgzMDUzNTg4ODcsCiAgICAgICAgICAgICAgICAwLjA2NTMxNjcxNDM0NjQwODg0CiAgICAgICAgICAgIF0sCiAgICAgICAgICAgICJtaW4iIDogWwogICAgICAgICAgICAgICAgLTAuMjUxNzE4NjcwMTI5Nzc2LAogICAgICAgICAgICAgICAgLTAuMzY1NzY1NjkwODAzNTI3ODMsCiAgICAgICAgICAgICAgICAtMC4wNjUzMTY3MzY2OTgxNTA2MwogICAgICAgICAgICBdLAogICAgICAgICAgICAidHlwZSIgOiAiVkVDMyIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICAgImJ1ZmZlclZpZXciIDogMSwKICAgICAgICAgICAgImNvbXBvbmVudFR5cGUiIDogNTEyNiwKICAgICAgICAgICAgImNvdW50IiA6IDM1OCwKICAgICAgICAgICAgInR5cGUiIDogIlZFQzIiCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAgICJidWZmZXJWaWV3IiA6IDIsCiAgICAgICAgICAgICJjb21wb25lbnRUeXBlIiA6IDUxMjYsCiAgICAgICAgICAgICJjb3VudCIgOiAzNTgsCiAgICAgICAgICAgICJ0eXBlIiA6ICJWRUMzIgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAiYnVmZmVyVmlldyIgOiAzLAogICAgICAgICAgICAiY29tcG9uZW50VHlwZSIgOiA1MTIzLAogICAgICAgICAgICAiY291bnQiIDogOTAwLAogICAgICAgICAgICAidHlwZSIgOiAiU0NBTEFSIgogICAgICAgIH0KICAgIF0sCiAgICAiYnVmZmVyVmlld3MiIDogWwogICAgICAgIHsKICAgICAgICAgICAgImJ1ZmZlciIgOiAwLAogICAgICAgICAgICAiYnl0ZUxlbmd0aCIgOiA0Mjk2LAogICAgICAgICAgICAiYnl0ZU9mZnNldCIgOiAwLAogICAgICAgICAgICAidGFyZ2V0IiA6IDM0OTYyCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAgICJidWZmZXIiIDogMCwKICAgICAgICAgICAgImJ5dGVMZW5ndGgiIDogMjg2NCwKICAgICAgICAgICAgImJ5dGVPZmZzZXQiIDogNDI5NiwKICAgICAgICAgICAgInRhcmdldCIgOiAzNDk2MgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgICAiYnVmZmVyIiA6IDAsCiAgICAgICAgICAgICJieXRlTGVuZ3RoIiA6IDQyOTYsCiAgICAgICAgICAgICJieXRlT2Zmc2V0IiA6IDcxNjAsCiAgICAgICAgICAgICJ0YXJnZXQiIDogMzQ5NjIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICAgImJ1ZmZlciIgOiAwLAogICAgICAgICAgICAiYnl0ZUxlbmd0aCIgOiAxODAwLAogICAgICAgICAgICAiYnl0ZU9mZnNldCIgOiAxMTQ1NiwKICAgICAgICAgICAgInRhcmdldCIgOiAzNDk2MwogICAgICAgIH0KICAgIF0sCiAgICAic2FtcGxlcnMiIDogWwogICAgICAgIHsKICAgICAgICAgICAgIm1hZ0ZpbHRlciIgOiA5NzI5LAogICAgICAgICAgICAibWluRmlsdGVyIiA6IDk5ODcKICAgICAgICB9CiAgICBdLAogICAgImJ1ZmZlcnMiIDogWwogICAgICAgIHsKICAgICAgICAgICAgImJ5dGVMZW5ndGgiIDogMTMyNTYsCiAgICAgICAgICAgICJ1cmkiIDogInN3b3JkXzFoYW5kZWQuYmluIgogICAgICAgIH0KICAgIF0KfQo=
+{
+    "asset" : {
+        "generator" : "Khronos glTF Blender I/O v3.4.50",
+        "version" : "2.0"
+    },
+    "scene" : 0,
+    "scenes" : [
+        {
+            "name" : "Scene",
+            "nodes" : [
+                0
+            ]
+        }
+    ],
+    "nodes" : [
+        {
+            "mesh" : 0,
+            "name" : "sword_1handed"
+        }
+    ],
+    "materials" : [
+        {
+            "doubleSided" : true,
+            "name" : "knight_texture",
+            "pbrMetallicRoughness" : {
+                "baseColorTexture" : {
+                    "index" : 0
+                },
+                "metallicFactor" : 0,
+                "roughnessFactor" : 0.5
+            }
+        }
+    ],
+    "meshes" : [
+        {
+            "name" : "Cube.11839",
+            "primitives" : [
+                {
+                    "attributes" : {
+                        "POSITION" : 0,
+                        "TEXCOORD_0" : 1,
+                        "NORMAL" : 2
+                    },
+                    "indices" : 3,
+                    "material" : 0
+                }
+            ]
+        }
+    ],
+    "textures" : [
+        {
+            "sampler" : 0,
+            "source" : 0
+        }
+    ],
+    "images" : [
+        {
+            "mimeType" : "image/png",
+            "name" : "knight_texture",
+            "uri" : "knight_texture.png"
+        }
+    ],
+    "accessors" : [
+        {
+            "bufferView" : 0,
+            "componentType" : 5126,
+            "count" : 358,
+            "max" : [
+                0.2517259120941162,
+                1.4094958305358887,
+                0.06531671434640884
+            ],
+            "min" : [
+                -0.251718670129776,
+                -0.36576569080352783,
+                -0.06531673669815063
+            ],
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 1,
+            "componentType" : 5126,
+            "count" : 358,
+            "type" : "VEC2"
+        },
+        {
+            "bufferView" : 2,
+            "componentType" : 5126,
+            "count" : 358,
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 3,
+            "componentType" : 5123,
+            "count" : 900,
+            "type" : "SCALAR"
+        }
+    ],
+    "bufferViews" : [
+        {
+            "buffer" : 0,
+            "byteLength" : 4296,
+            "byteOffset" : 0,
+            "target" : 34962
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 2864,
+            "byteOffset" : 4296,
+            "target" : 34962
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 4296,
+            "byteOffset" : 7160,
+            "target" : 34962
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 1800,
+            "byteOffset" : 11456,
+            "target" : 34963
+        }
+    ],
+    "samplers" : [
+        {
+            "magFilter" : 9729,
+            "minFilter" : 9987
+        }
+    ],
+    "buffers" : [
+        {
+            "byteLength" : 13256,
+            "uri" : "sword_1handed.bin"
+        }
+    ]
+}

@@ -1,1 +1,63 @@
-ZXh0ZW5kcyBDaGFyYWN0ZXJCb2R5M0QKIyMg5pW177yI5Zyf5Y+w77yJ77ya44OX44Os44Kk44Ok44O844KS6L+944GE44GL44GR44CB6L+R44Gl44GE44Gf44KJ5pS75pKD44Ki44OL44Oh44O844K344On44Oz44KS5Ye644GZ44Gg44GR44CCCiMjIEhQ44O744OA44Oh44O844K45Yik5a6a44Gv5qyh5bel56iL44Gn5a6f6KOF44GZ44KL44CCCgpjb25zdCBTUEVFRCA6PSAyLjIKY29uc3QgU1RPUF9ESVNUQU5DRSA6PSAxLjcKY29uc3QgQVRUQUNLX1JBTkdFIDo9IDIuMAoKdmFyIGdyYXZpdHk6IGZsb2F0ID0gUHJvamVjdFNldHRpbmdzLmdldF9zZXR0aW5nKCJwaHlzaWNzLzNkL2RlZmF1bHRfZ3Jhdml0eSIpCgpAb25yZWFkeSB2YXIgbW9kZWw6IE5vZGUzRCA9ICRNb2RlbApAb25yZWFkeSB2YXIgYW5pbTogQW5pbWF0aW9uUGxheWVyID0gJE1vZGVsLmZpbmRfY2hpbGQoIkFuaW1hdGlvblBsYXllciIsIHRydWUsIGZhbHNlKQoKdmFyIF9hdHRhY2tfY29vbGRvd24gOj0gMC4wCnZhciBfYWN0aW9uX3RpbWVyIDo9IDAuMAoKZnVuYyBfcmVhZHkoKSAtPiB2b2lkOgoJYWRkX3RvX2dyb3VwKCJlbmVteSIpCglpZiBhbmltOgoJCWFuaW0ucGxheSgiSWRsZSIpCgpmdW5jIF9waHlzaWNzX3Byb2Nlc3MoZGVsdGE6IGZsb2F0KSAtPiB2b2lkOgoJaWYgbm90IGlzX29uX2Zsb29yKCk6CgkJdmVsb2NpdHkueSAtPSBncmF2aXR5ICogZGVsdGEKCWVsc2U6CgkJdmVsb2NpdHkueSA9IC0wLjEKCglfYXR0YWNrX2Nvb2xkb3duID0gbWF4KF9hdHRhY2tfY29vbGRvd24gLSBkZWx0YSwgMC4wKQoJX2FjdGlvbl90aW1lciA9IG1heChfYWN0aW9uX3RpbWVyIC0gZGVsdGEsIDAuMCkKCgl2YXIgcGxheWVycyA6PSBnZXRfdHJlZSgpLmdldF9ub2Rlc19pbl9ncm91cCgicGxheWVyIikKCWlmIHBsYXllcnMuaXNfZW1wdHkoKToKCQl2ZWxvY2l0eS54ID0gMAoJCXZlbG9jaXR5LnogPSAwCgkJbW92ZV9hbmRfc2xpZGUoKQoJCXJldHVybgoJdmFyIHRhcmdldCA6PSBwbGF5ZXJzWzBdIGFzIE5vZGUzRAoJdmFyIHRvX3RhcmdldCA6PSB0YXJnZXQuZ2xvYmFsX3Bvc2l0aW9uIC0gZ2xvYmFsX3Bvc2l0aW9uCgl0b190YXJnZXQueSA9IDAKCXZhciBkaXN0IDo9IHRvX3RhcmdldC5sZW5ndGgoKQoKCWlmIGRpc3QgPiBTVE9QX0RJU1RBTkNFOgoJCXZhciBkaXIgOj0gdG9fdGFyZ2V0Lm5vcm1hbGl6ZWQoKQoJCXZlbG9jaXR5LnggPSBkaXIueCAqIFNQRUVECgkJdmVsb2NpdHkueiA9IGRpci56ICogU1BFRUQKCQltb2RlbC5yb3RhdGlvbi55ID0gbGVycF9hbmdsZShtb2RlbC5yb3RhdGlvbi55LCBhdGFuMihkaXIueCwgZGlyLnopLCAxLjAgLSBwb3coMC4wMDEsIGRlbHRhKSkKCQlpZiBhbmltIGFuZCBfYWN0aW9uX3RpbWVyIDw9IDAuMCBhbmQgYW5pbS5jdXJyZW50X2FuaW1hdGlvbiAhPSAiV2Fsa2luZ19CIjoKCQkJYW5pbS5wbGF5KCJXYWxraW5nX0IiLCAwLjE1KQoJZWxzZToKCQl2ZWxvY2l0eS54ID0gMAoJCXZlbG9jaXR5LnogPSAwCgkJaWYgZGlzdCA+IDAuMDU6CgkJCXZhciBkaXIyIDo9IHRvX3RhcmdldC5ub3JtYWxpemVkKCkKCQkJbW9kZWwucm90YXRpb24ueSA9IGxlcnBfYW5nbGUobW9kZWwucm90YXRpb24ueSwgYXRhbjIoZGlyMi54LCBkaXIyLnopLCAxLjAgLSBwb3coMC4wMDEsIGRlbHRhKSkKCQlpZiBfYXR0YWNrX2Nvb2xkb3duIDw9IDAuMCBhbmQgYW5pbToKCQkJYW5pbS5wbGF5KCIxSF9NZWxlZV9BdHRhY2tfQ2hvcCIpCgkJCV9hdHRhY2tfY29vbGRvd24gPSAxLjYKCQkJX2FjdGlvbl90aW1lciA9IDAuNgoJCWVsaWYgYW5pbSBhbmQgX2FjdGlvbl90aW1lciA8PSAwLjAgYW5kIGFuaW0uY3VycmVudF9hbmltYXRpb24gIT0gIklkbGVfQ29tYmF0IjoKCQkJaWYgYW5pbS5oYXNfYW5pbWF0aW9uKCJJZGxlX0NvbWJhdCIpOgoJCQkJYW5pbS5wbGF5KCJJZGxlX0NvbWJhdCIsIDAuMTUpCgoJbW92ZV9hbmRfc2xpZGUoKQo=
+extends CharacterBody3D
+## 敵（土台）：プレイヤーを追いかけ、近づいたら攻撃アニメーションを出すだけ。
+## HP・ダメージ判定は次工程で実装する。
+
+const SPEED := 2.2
+const STOP_DISTANCE := 1.7
+const ATTACK_RANGE := 2.0
+
+var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
+
+@onready var model: Node3D = $Model
+@onready var anim: AnimationPlayer = $Model.find_child("AnimationPlayer", true, false)
+
+var _attack_cooldown := 0.0
+var _action_timer := 0.0
+
+func _ready() -> void:
+	add_to_group("enemy")
+	if anim:
+		anim.play("Idle")
+
+func _physics_process(delta: float) -> void:
+	if not is_on_floor():
+		velocity.y -= gravity * delta
+	else:
+		velocity.y = -0.1
+
+	_attack_cooldown = max(_attack_cooldown - delta, 0.0)
+	_action_timer = max(_action_timer - delta, 0.0)
+
+	var players := get_tree().get_nodes_in_group("player")
+	if players.is_empty():
+		velocity.x = 0
+		velocity.z = 0
+		move_and_slide()
+		return
+	var target := players[0] as Node3D
+	var to_target := target.global_position - global_position
+	to_target.y = 0
+	var dist := to_target.length()
+
+	if dist > STOP_DISTANCE:
+		var dir := to_target.normalized()
+		velocity.x = dir.x * SPEED
+		velocity.z = dir.z * SPEED
+		model.rotation.y = lerp_angle(model.rotation.y, atan2(dir.x, dir.z), 1.0 - pow(0.001, delta))
+		if anim and _action_timer <= 0.0 and anim.current_animation != "Walking_B":
+			anim.play("Walking_B", 0.15)
+	else:
+		velocity.x = 0
+		velocity.z = 0
+		if dist > 0.05:
+			var dir2 := to_target.normalized()
+			model.rotation.y = lerp_angle(model.rotation.y, atan2(dir2.x, dir2.z), 1.0 - pow(0.001, delta))
+		if _attack_cooldown <= 0.0 and anim:
+			anim.play("1H_Melee_Attack_Chop")
+			_attack_cooldown = 1.6
+			_action_timer = 0.6
+		elif anim and _action_timer <= 0.0 and anim.current_animation != "Idle_Combat":
+			if anim.has_animation("Idle_Combat"):
+				anim.play("Idle_Combat", 0.15)
+
+	move_and_slide()

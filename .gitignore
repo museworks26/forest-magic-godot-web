@@ -1,1 +1,5 @@
-Z2FtZS8uZ29kb3QvCmdhbWUvYnVpbGQvCmdhbWUvYXNzZXRzLyoqLyouZ2xiCmdhbWUvYXNzZXRzLyoqLyouYmluCmdhbWUvYXNzZXRzLyoqLyoucG5nCg==
+game/.godot/
+game/build/
+game/assets/**/*.glb
+game/assets/**/*.bin
+game/assets/**/*.png

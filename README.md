@@ -1,1 +1,29 @@
-IyDmo67jga7prZTms5XjgqLjgq/jgrfjg6fjg7PvvIhHb2RvdOeJiOODu+Wcn+WPsO+8iQoK44K544Oe44Ob5ZCR44GR44CM5Ymj77yL6YqD44CN44Ki44Kv44K344On44Oz44GuIEdvZG90IDQuNCDjg5fjg63jgrjjgqfjgq/jg4jjgIIK5bem44K544OG44Kj44OD44Kv56e75YuV44CB6Led6Zui44Gn5Ymj77yP6YqD44GM5YiH44KK5pu/44KP44KL6Kit6KiI44GuIDNEIOeJiOWcn+WPsOOBp+OBmeOAggoKIyMgV2Vi54mI77yI44K544Oe44Ob44Gn6YGK44G277yJCgpgbWFpbmAg44GrIHB1c2gg44GZ44KL44GoIEdpdEh1YiBBY3Rpb25zIOOBjAoKMS4gQ0MwIOe0oOadkOOCkuWPluW+l++8iGB0b29scy9mZXRjaF9hc3NldHMuc2hg44CB44OQ44Kk44OK44Oq44Gv44Oq44Od44K444OI44Oq44Gr572u44GL44Gq44GE77yJCjIuIEdvZG90IDQuNCDjgacgV2ViIOabuOOBjeWHuuOBlwozLiBHaXRIdWIgUGFnZXMg44G45YWs6ZaLCgrjgb7jgafoh6rli5XjgafooYzjgYTjgb7jgZnjgILlhazplotVUkzjga8KYGh0dHBzOi8vbXVzZXdvcmtzMjYuZ2l0aHViLmlvL2ZvcmVzdC1tYWdpYy1nb2RvdC13ZWIvYCDjga7lvaLjgavjgarjgorjgb7jgZnjgIIKCuWIneWbnuOBoOOBkeOAgeODquODneOCuOODiOODquOBriBTZXR0aW5ncyDihpIgUGFnZXMg4oaSIEJ1aWxkIGFuZCBkZXBsb3ltZW50IOOBpwrjgIxHaXRIdWIgQWN0aW9uc+OAjeOCkumBuOOBtuW/heimgeOBjOOBguOCi+WgtOWQiOOBjOOBguOCiuOBvuOBmeOAggoKIyMg44Ot44O844Kr44Or44Gn6ZaL44GPCgpgYGBiYXNoCmJhc2ggdG9vbHMvZmV0Y2hfYXNzZXRzLnNoCiMgR29kb3QgNC40IOOBpyBnYW1lL3Byb2plY3QuZ29kb3Qg44KS44Kk44Oz44Od44O844OI44GX44Gm5a6f6KGMCmBgYAoKIyMg57Sg5p2QCgrlhajjgaYgQ0Mw44CC5Ye65YW444Go44Op44Kk44K744Oz44K544GvIGBBU1NFVFMubWRgIOOCkuWPgueFp+OAggo=
+# 森の魔法アクション（Godot版・土台）
+
+スマホ向け「剣＋銃」アクションの Godot 4.4 プロジェクト。
+左スティック移動、距離で剣／銃が切り替わる設計の 3D 版土台です。
+
+## Web版（スマホで遊ぶ）
+
+`main` に push すると GitHub Actions が
+
+1. CC0 素材を取得（`tools/fetch_assets.sh`、バイナリはリポジトリに置かない）
+2. Godot 4.4 で Web 書き出し
+3. GitHub Pages へ公開
+
+まで自動で行います。公開URLは
+`https://museworks26.github.io/forest-magic-godot-web/` の形になります。
+
+初回だけ、リポジトリの Settings → Pages → Build and deployment で
+「GitHub Actions」を選ぶ必要がある場合があります。
+
+## ローカルで開く
+
+```bash
+bash tools/fetch_assets.sh
+# Godot 4.4 で game/project.godot をインポートして実行
+```
+
+## 素材
+
+全て CC0。出典とライセンスは `ASSETS.md` を参照。

@@ -1,1 +1,42 @@
-ZXh0ZW5kcyBOb2RlM0QKIyMg5bqD5aC044Gu5bCP54mp6YWN572u77yIS2VubmV5IE5hdHVyZSBLaXQgLyBDQzDvvIkKIyMg5Lit5aSu44Gv5oim6ZeY55So44Gr56m644GR44CB5ZGo5Zuy44Gr5pyo44O75bKp44O744Kt44OO44Kz44Gq44Gp44KS5Lim44G544KL44CCCgpjb25zdCBQUk9QUzogQXJyYXkgPSBbCgkjIFvjg5HjgrksIHgsIHosIOWbnui7olkoZGVnKSwg44K544Kx44O844OrXQoJWyJyZXM6Ly9hc3NldHMvbmF0dXJlL3RyZWVfb2FrLmdsYiIsIC0xNC4wLCAtMTIuMCwgMjAuMCwgMS42XSwKCVsicmVzOi8vYXNzZXRzL25hdHVyZS90cmVlX3BpbmVUYWxsQS5nbGIiLCAxMy4wLCAtMTQuMCwgLTM1LjAsIDEuNF0sCglbInJlczovL2Fzc2V0cy9uYXR1cmUvdHJlZV9kZWZhdWx0LmdsYiIsIC0xOC4wLCAyLjAsIDgwLjAsIDEuNV0sCglbInJlczovL2Fzc2V0cy9uYXR1cmUvdHJlZV9mYXQuZ2xiIiwgMTcuMCwgNi4wLCAxNDAuMCwgMS41XSwKCVsicmVzOi8vYXNzZXRzL25hdHVyZS90cmVlX2RldGFpbGVkLmdsYiIsIC0xMC4wLCAxNS4wLCAtNjAuMCwgMS40XSwKCVsicmVzOi8vYXNzZXRzL25hdHVyZS90cmVlX3BpbmVUYWxsQS5nbGIiLCA5LjAsIDE2LjAsIDEwLjAsIDEuM10sCglbInJlczovL2Fzc2V0cy9uYXR1cmUvcm9ja19sYXJnZUEuZ2xiIiwgLTguMCwgLTE2LjAsIDQ1LjAsIDEuOF0sCglbInJlczovL2Fzc2V0cy9uYXR1cmUvcm9ja19zbWFsbEEuZ2xiIiwgMTUuMCwgLTYuMCwgMC4wLCAxLjJdLAoJWyJyZXM6Ly9hc3NldHMvbmF0dXJlL3N0b25lX3NtYWxsQS5nbGIiLCAtMTYuMCwgLTUuMCwgNzAuMCwgMS40XSwKCVsicmVzOi8vYXNzZXRzL25hdHVyZS9yb2NrX3NtYWxsVG9wQS5nbGIiLCA2LjAsIC0xMS4wLCAxMTAuMCwgMS4xXSwKCVsicmVzOi8vYXNzZXRzL25hdHVyZS9tdXNocm9vbV9yZWQuZ2xiIiwgLTUuNSwgOC4wLCAwLjAsIDEuNl0sCglbInJlczovL2Fzc2V0cy9uYXR1cmUvbXVzaHJvb21fcmVkR3JvdXAuZ2xiIiwgNy41LCA5LjUsIDMwLjAsIDEuNF0sCglbInJlczovL2Fzc2V0cy9uYXR1cmUvbXVzaHJvb21fdGFuLmdsYiIsIDQuMCwgLTguNSwgMC4wLCAxLjVdLAoJWyJyZXM6Ly9hc3NldHMvbmF0dXJlL3BsYW50X2J1c2hMYXJnZS5nbGIiLCAtMTIuMCwgOS4wLCAxNS4wLCAxLjNdLAoJWyJyZXM6Ly9hc3NldHMvbmF0dXJlL3BsYW50X2J1c2guZ2xiIiwgMTIuMCwgMTIuMCwgLTI1LjAsIDEuMl0sCglbInJlczovL2Fzc2V0cy9uYXR1cmUvc3R1bXBfcm91bmQuZ2xiIiwgLTYuMCwgLTYuNSwgNTUuMCwgMS4zXSwKCVsicmVzOi8vYXNzZXRzL25hdHVyZS9sb2cuZ2xiIiwgMTAuNSwgLTIuMCwgODUuMCwgMS4yXSwKCVsicmVzOi8vYXNzZXRzL25hdHVyZS9mbG93ZXJfcmVkQS5nbGIiLCAtMy4wLCAxMi41LCAwLjAsIDEuNl0sCglbInJlczovL2Fzc2V0cy9uYXR1cmUvZmxvd2VyX3B1cnBsZUEuZ2xiIiwgMy41LCAxMy4wLCAwLjAsIDEuNl0sCglbInJlczovL2Fzc2V0cy9uYXR1cmUvZmxvd2VyX3llbGxvd0EuZ2xiIiwgLTExLjAsIC0yLjUsIDAuMCwgMS42XSwKCVsicmVzOi8vYXNzZXRzL25hdHVyZS9ncmFzc19sYXJnZS5nbGIiLCA4LjAsIDMuMCwgMC4wLCAxLjhdLAoJWyJyZXM6Ly9hc3NldHMvbmF0dXJlL2dyYXNzX2xhcmdlLmdsYiIsIC05LjAsIC0xMS4wLCA0MC4wLCAxLjhdLApdCgpmdW5jIF9yZWFkeSgpIC0+IHZvaWQ6Cglmb3IgZW50cnkgaW4gUFJPUFM6CgkJdmFyIHNjZW5lIDo9IGxvYWQoZW50cnlbMF0pIGFzIFBhY2tlZFNjZW5lCgkJaWYgc2NlbmUgPT0gbnVsbDoKCQkJcHVzaF93YXJuaW5nKCJwcm9wczogZmFpbGVkIHRvIGxvYWQgJXMiICUgZW50cnlbMF0pCgkJCWNvbnRpbnVlCgkJdmFyIG5vZGUgOj0gc2NlbmUuaW5zdGFudGlhdGUoKSBhcyBOb2RlM0QKCQlub2RlLnBvc2l0aW9uID0gVmVjdG9yMyhlbnRyeVsxXSwgMC4wLCBlbnRyeVsyXSkKCQlub2RlLnJvdGF0aW9uX2RlZ3JlZXMueSA9IGVudHJ5WzNdCgkJdmFyIHMgOj0gZmxvYXQoZW50cnlbNF0pCgkJbm9kZS5zY2FsZSA9IFZlY3RvcjMocywgcywgcykKCQlhZGRfY2hpbGQobm9kZSkK
+extends Node3D
+## 広場の小物配置（Kenney Nature Kit / CC0）
+## 中央は戦闘用に空け、周囲に木・岩・キノコなどを並べる。
+
+const PROPS: Array = [
+	# [パス, x, z, 回転Y(deg), スケール]
+	["res://assets/nature/tree_oak.glb", -14.0, -12.0, 20.0, 1.6],
+	["res://assets/nature/tree_pineTallA.glb", 13.0, -14.0, -35.0, 1.4],
+	["res://assets/nature/tree_default.glb", -18.0, 2.0, 80.0, 1.5],
+	["res://assets/nature/tree_fat.glb", 17.0, 6.0, 140.0, 1.5],
+	["res://assets/nature/tree_detailed.glb", -10.0, 15.0, -60.0, 1.4],
+	["res://assets/nature/tree_pineTallA.glb", 9.0, 16.0, 10.0, 1.3],
+	["res://assets/nature/rock_largeA.glb", -8.0, -16.0, 45.0, 1.8],
+	["res://assets/nature/rock_smallA.glb", 15.0, -6.0, 0.0, 1.2],
+	["res://assets/nature/stone_smallA.glb", -16.0, -5.0, 70.0, 1.4],
+	["res://assets/nature/rock_smallTopA.glb", 6.0, -11.0, 110.0, 1.1],
+	["res://assets/nature/mushroom_red.glb", -5.5, 8.0, 0.0, 1.6],
+	["res://assets/nature/mushroom_redGroup.glb", 7.5, 9.5, 30.0, 1.4],
+	["res://assets/nature/mushroom_tan.glb", 4.0, -8.5, 0.0, 1.5],
+	["res://assets/nature/plant_bushLarge.glb", -12.0, 9.0, 15.0, 1.3],
+	["res://assets/nature/plant_bush.glb", 12.0, 12.0, -25.0, 1.2],
+	["res://assets/nature/stump_round.glb", -6.0, -6.5, 55.0, 1.3],
+	["res://assets/nature/log.glb", 10.5, -2.0, 85.0, 1.2],
+	["res://assets/nature/flower_redA.glb", -3.0, 12.5, 0.0, 1.6],
+	["res://assets/nature/flower_purpleA.glb", 3.5, 13.0, 0.0, 1.6],
+	["res://assets/nature/flower_yellowA.glb", -11.0, -2.5, 0.0, 1.6],
+	["res://assets/nature/grass_large.glb", 8.0, 3.0, 0.0, 1.8],
+	["res://assets/nature/grass_large.glb", -9.0, -11.0, 40.0, 1.8],
+]
+
+func _ready() -> void:
+	for entry in PROPS:
+		var scene := load(entry[0]) as PackedScene
+		if scene == null:
+			push_warning("props: failed to load %s" % entry[0])
+			continue
+		var node := scene.instantiate() as Node3D
+		node.position = Vector3(entry[1], 0.0, entry[2])
+		node.rotation_degrees.y = entry[3]
+		var s := float(entry[4])
+		node.scale = Vector3(s, s, s)
+		add_child(node)

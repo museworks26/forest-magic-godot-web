@@ -1,1 +1,117 @@
-ZXh0ZW5kcyBDaGFyYWN0ZXJCb2R5M0QKIyMg44OX44Os44Kk44Ok44O877yI5Ymj77yL6YqD44Ki44Kv44K344On44Oz44Gu5Zyf5Y+w77yJCiMjIC0gV0FTRC/lt6bjgrnjg4bjgqPjg4Pjgq/jgafnp7vli5XvvIjjgqvjg6Hjg6nln7rmupbvvInjgIHjg6Ljg4fjg6vjga/np7vli5XmlrnlkJHjgpLlkJHjgY8KIyMgLSBBbmltYXRpb25QbGF5ZXIg44GnIElkbGUgLyBXYWxraW5nX0EgLyBSdW5uaW5nX0Eg44KS5YiH44KK5pu/44GICiMjIC0g5pS75pKD44O75Zue6YG/44Gv44Ki44OL44Oh44O844K344On44Oz5YaN55Sf77yL57Ch5piT44Oi44O844K344On44Oz44Gu44G/77yI5Yik5a6a44Gv5qyh5bel56iL77yJCgpjb25zdCBXQUxLX1NQRUVEIDo9IDMuNApjb25zdCBSVU5fU1BFRUQgOj0gNS42CmNvbnN0IEFDQ0VMIDo9IDE0LjAKY29uc3QgRE9ER0VfU1BFRUQgOj0gOS4wCgojIyBLYXlLaXTjg6Ljg4fjg6vjgYzpgIblkJHjgY3jgavopovjgYjjgovloLTlkIjjga8gUEkg44KS5YWl44KM44KLCkBleHBvcnQgdmFyIGZhY2Vfb2Zmc2V0IDo9IDAuMAoKdmFyIGdyYXZpdHk6IGZsb2F0ID0gUHJvamVjdFNldHRpbmdzLmdldF9zZXR0aW5nKCJwaHlzaWNzLzNkL2RlZmF1bHRfZ3Jhdml0eSIpCgpAb25yZWFkeSB2YXIgbW9kZWw6IE5vZGUzRCA9ICRNb2RlbApAb25yZWFkeSB2YXIgYW5pbTogQW5pbWF0aW9uUGxheWVyID0gJE1vZGVsLmZpbmRfY2hpbGQoIkFuaW1hdGlvblBsYXllciIsIHRydWUsIGZhbHNlKQpAb25yZWFkeSB2YXIgY2FtZXJhX3Bpdm90OiBOb2RlM0QgPSAkQ2FtZXJhUGl2b3QKCnZhciBfYWN0aW9uX3RpbWVyIDo9IDAuMAp2YXIgX2RvZGdlX2RpciA6PSBWZWN0b3IzLlpFUk8KdmFyIF9kb2RnZV90aW1lciA6PSAwLjAKdmFyIF9jYW1fcGl0Y2ggOj0gLTAuNTUKCmZ1bmMgX3JlYWR5KCkgLT4gdm9pZDoKCWFkZF90b19ncm91cCgicGxheWVyIikKCWlmIGFuaW06CgkJYW5pbS5wbGF5KCJJZGxlIikKCmZ1bmMgX3VuaGFuZGxlZF9pbnB1dChldmVudDogSW5wdXRFdmVudCkgLT4gdm9pZDoKCWlmIGV2ZW50IGlzIElucHV0RXZlbnRNb3VzZUJ1dHRvbiBhbmQgZXZlbnQucHJlc3NlZCBhbmQgSW5wdXQubW91c2VfbW9kZSAhPSBJbnB1dC5NT1VTRV9NT0RFX0NBUFRVUkVEOgoJCUlucHV0Lm1vdXNlX21vZGUgPSBJbnB1dC5NT1VTRV9NT0RFX0NBUFRVUkVECglpZiBldmVudCBpcyBJbnB1dEV2ZW50TW91c2VNb3Rpb24gYW5kIElucHV0Lm1vdXNlX21vZGUgPT0gSW5wdXQuTU9VU0VfTU9ERV9DQVBUVVJFRDoKCQljYW1lcmFfcGl2b3Qucm90YXRlX3koLWV2ZW50LnJlbGF0aXZlLnggKiAwLjAwMzUpCgkJX2NhbV9waXRjaCA9IGNsYW1wKF9jYW1fcGl0Y2ggLSBldmVudC5yZWxhdGl2ZS55ICogMC4wMDMsIC0xLjEsIC0wLjE1KQoJCWNhbWVyYV9waXZvdC5yb3RhdGlvbi54ID0gX2NhbV9waXRjaAoJaWYgZXZlbnQuaXNfYWN0aW9uX3ByZXNzZWQoImF0dGFja19tZWxlZSIpOgoJCXBlcmZvcm1fbWVsZWUoKQoJaWYgZXZlbnQuaXNfYWN0aW9uX3ByZXNzZWQoImF0dGFja19yYW5nZWQiKToKCQlwZXJmb3JtX3JhbmdlZCgpCglpZiBldmVudC5pc19hY3Rpb25fcHJlc3NlZCgiZG9kZ2UiKToKCQlwZXJmb3JtX2RvZGdlKCkKCiMjIOOCv+ODg+ODgVVJ77yIdG91Y2hfY29udHJvbHPvvInjgYvjgonjgoLlkbzjgbDjgozjgovlhazplotBUEkKZnVuYyBwZXJmb3JtX21lbGVlKCkgLT4gdm9pZDoKCV9wbGF5X2FjdGlvbigiMUhfTWVsZWVfQXR0YWNrX1NsaWNlX0hvcml6b250YWwiLCAwLjQ1KQoKZnVuYyBwZXJmb3JtX3JhbmdlZCgpIC0+IHZvaWQ6CglfcGxheV9hY3Rpb24oIjFIX1JhbmdlZF9TaG9vdCIsIDAuNCkKCmZ1bmMgcGVyZm9ybV9kb2RnZSgpIC0+IHZvaWQ6Cglfc3RhcnRfZG9kZ2UoKQoKZnVuYyBfcGxheV9hY3Rpb24oYW5pbV9uYW1lOiBTdHJpbmcsIGR1cmF0aW9uOiBmbG9hdCkgLT4gdm9pZDoKCWlmIF9hY3Rpb25fdGltZXIgPiAwLjA6CgkJcmV0dXJuCglfYWN0aW9uX3RpbWVyID0gZHVyYXRpb24KCWlmIGFuaW0gYW5kIGFuaW0uaGFzX2FuaW1hdGlvbihhbmltX25hbWUpOgoJCWFuaW0ucGxheShhbmltX25hbWUpCgpmdW5jIF9zdGFydF9kb2RnZSgpIC0+IHZvaWQ6CglpZiBfZG9kZ2VfdGltZXIgPiAwLjA6CgkJcmV0dXJuCgl2YXIgaW5wdXRfZGlyIDo9IF9pbnB1dF9kaXJlY3Rpb24oKQoJX2RvZGdlX2RpciA9IGlucHV0X2RpciBpZiBpbnB1dF9kaXIubGVuZ3RoKCkgPiAwLjEgZWxzZSAtbW9kZWwuZ2xvYmFsX3RyYW5zZm9ybS5iYXNpcy56CglfZG9kZ2VfdGltZXIgPSAwLjI4CglpZiBhbmltIGFuZCBhbmltLmhhc19hbmltYXRpb24oIkRvZGdlX0ZvcndhcmQiKToKCQlhbmltLnBsYXkoIkRvZGdlX0ZvcndhcmQiKQoJX2FjdGlvbl90aW1lciA9IDAuMjgKCmZ1bmMgX2lucHV0X2RpcmVjdGlvbigpIC0+IFZlY3RvcjM6Cgl2YXIgaXYgOj0gSW5wdXQuZ2V0X3ZlY3RvcigibW92ZV9sZWZ0IiwgIm1vdmVfcmlnaHQiLCAibW92ZV9mb3J3YXJkIiwgIm1vdmVfYmFjayIpCgl2YXIgYmFzaXNfeWF3IDo9IGNhbWVyYV9waXZvdC5nbG9iYWxfdHJhbnNmb3JtLmJhc2lzCgl2YXIgZm9yd2FyZCA6PSAtYmFzaXNfeWF3LnoKCXZhciByaWdodCA6PSBiYXNpc195YXcueAoJZm9yd2FyZC55ID0gMAoJcmlnaHQueSA9IDAKCXJldHVybiAocmlnaHQubm9ybWFsaXplZCgpICogaXYueCArIGZvcndhcmQubm9ybWFsaXplZCgpICogLWl2LnkpCgpmdW5jIF9waHlzaWNzX3Byb2Nlc3MoZGVsdGE6IGZsb2F0KSAtPiB2b2lkOgoJaWYgbm90IGlzX29uX2Zsb29yKCk6CgkJdmVsb2NpdHkueSAtPSBncmF2aXR5ICogZGVsdGEKCWVsc2U6CgkJdmVsb2NpdHkueSA9IC0wLjEKCglfYWN0aW9uX3RpbWVyID0gbWF4KF9hY3Rpb25fdGltZXIgLSBkZWx0YSwgMC4wKQoKCXZhciBkaXIgOj0gX2lucHV0X2RpcmVjdGlvbigpCgl2YXIgdGFyZ2V0X3NwZWVkIDo9IFJVTl9TUEVFRCBpZiBkaXIubGVuZ3RoKCkgPiAwLjg1IGVsc2UgV0FMS19TUEVFRAoKCWlmIF9kb2RnZV90aW1lciA+IDAuMDoKCQlfZG9kZ2VfdGltZXIgLT0gZGVsdGEKCQl2ZWxvY2l0eS54ID0gX2RvZGdlX2Rpci54ICogRE9ER0VfU1BFRUQKCQl2ZWxvY2l0eS56ID0gX2RvZGdlX2Rpci56ICogRE9ER0VfU1BFRUQKCWVsc2U6CgkJdmVsb2NpdHkueCA9IG1vdmVfdG93YXJkKHZlbG9jaXR5LngsIGRpci54ICogdGFyZ2V0X3NwZWVkLCBBQ0NFTCAqIGRlbHRhICogV0FMS19TUEVFRCkKCQl2ZWxvY2l0eS56ID0gbW92ZV90b3dhcmQodmVsb2NpdHkueiwgZGlyLnogKiB0YXJnZXRfc3BlZWQsIEFDQ0VMICogZGVsdGEgKiBXQUxLX1NQRUVEKQoKCWlmIGRpci5sZW5ndGgoKSA+IDAuMToKCQl2YXIgdGFyZ2V0X3lhdyA6PSBhdGFuMihkaXIueCwgZGlyLnopICsgZmFjZV9vZmZzZXQKCQltb2RlbC5yb3RhdGlvbi55ID0gbGVycF9hbmdsZShtb2RlbC5yb3RhdGlvbi55LCB0YXJnZXRfeWF3LCAxLjAgLSBwb3coMC4wMDAxLCBkZWx0YSkpCgoJbW92ZV9hbmRfc2xpZGUoKQoJX3VwZGF0ZV9hbmltYXRpb24oZGlyKQoKZnVuYyBfdXBkYXRlX2FuaW1hdGlvbihkaXI6IFZlY3RvcjMpIC0+IHZvaWQ6CglpZiBhbmltID09IG51bGwgb3IgX2FjdGlvbl90aW1lciA+IDAuMDoKCQlyZXR1cm4KCXZhciBwbGFuYXIgOj0gVmVjdG9yMih2ZWxvY2l0eS54LCB2ZWxvY2l0eS56KS5sZW5ndGgoKQoJdmFyIHdhbnQgOj0gIklkbGUiCglpZiBwbGFuYXIgPiA0LjI6CgkJd2FudCA9ICJSdW5uaW5nX0EiCgllbGlmIHBsYW5hciA+IDAuMzoKCQl3YW50ID0gIldhbGtpbmdfQSIKCWlmIGFuaW0uY3VycmVudF9hbmltYXRpb24gIT0gd2FudCBhbmQgYW5pbS5oYXNfYW5pbWF0aW9uKHdhbnQpOgoJCWFuaW0ucGxheSh3YW50LCAwLjE1KQo=
+extends CharacterBody3D
+## プレイヤー（剣＋銃アクションの土台）
+## - WASD/左スティックで移動（カメラ基準）、モデルは移動方向を向く
+## - AnimationPlayer で Idle / Walking_A / Running_A を切り替え
+## - 攻撃・回避はアニメーション再生＋簡易モーションのみ（判定は次工程）
+
+const WALK_SPEED := 3.4
+const RUN_SPEED := 5.6
+const ACCEL := 14.0
+const DODGE_SPEED := 9.0
+
+## KayKitモデルが逆向きに見える場合は PI を入れる
+@export var face_offset := 0.0
+
+var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
+
+@onready var model: Node3D = $Model
+@onready var anim: AnimationPlayer = $Model.find_child("AnimationPlayer", true, false)
+@onready var camera_pivot: Node3D = $CameraPivot
+
+var _action_timer := 0.0
+var _dodge_dir := Vector3.ZERO
+var _dodge_timer := 0.0
+var _cam_pitch := -0.55
+
+func _ready() -> void:
+	add_to_group("player")
+	if anim:
+		anim.play("Idle")
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.pressed and Input.mouse_mode != Input.MOUSE_MODE_CAPTURED:
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		camera_pivot.rotate_y(-event.relative.x * 0.0035)
+		_cam_pitch = clamp(_cam_pitch - event.relative.y * 0.003, -1.1, -0.15)
+		camera_pivot.rotation.x = _cam_pitch
+	if event.is_action_pressed("attack_melee"):
+		perform_melee()
+	if event.is_action_pressed("attack_ranged"):
+		perform_ranged()
+	if event.is_action_pressed("dodge"):
+		perform_dodge()
+
+## タッチUI（touch_controls）からも呼ばれる公開API
+func perform_melee() -> void:
+	_play_action("1H_Melee_Attack_Slice_Horizontal", 0.45)
+
+func perform_ranged() -> void:
+	_play_action("1H_Ranged_Shoot", 0.4)
+
+func perform_dodge() -> void:
+	_start_dodge()
+
+func _play_action(anim_name: String, duration: float) -> void:
+	if _action_timer > 0.0:
+		return
+	_action_timer = duration
+	if anim and anim.has_animation(anim_name):
+		anim.play(anim_name)
+
+func _start_dodge() -> void:
+	if _dodge_timer > 0.0:
+		return
+	var input_dir := _input_direction()
+	_dodge_dir = input_dir if input_dir.length() > 0.1 else -model.global_transform.basis.z
+	_dodge_timer = 0.28
+	if anim and anim.has_animation("Dodge_Forward"):
+		anim.play("Dodge_Forward")
+	_action_timer = 0.28
+
+func _input_direction() -> Vector3:
+	var iv := Input.get_vector("move_left", "move_right", "move_forward", "move_back")
+	var basis_yaw := camera_pivot.global_transform.basis
+	var forward := -basis_yaw.z
+	var right := basis_yaw.x
+	forward.y = 0
+	right.y = 0
+	return (right.normalized() * iv.x + forward.normalized() * -iv.y)
+
+func _physics_process(delta: float) -> void:
+	if not is_on_floor():
+		velocity.y -= gravity * delta
+	else:
+		velocity.y = -0.1
+
+	_action_timer = max(_action_timer - delta, 0.0)
+
+	var dir := _input_direction()
+	var target_speed := RUN_SPEED if dir.length() > 0.85 else WALK_SPEED
+
+	if _dodge_timer > 0.0:
+		_dodge_timer -= delta
+		velocity.x = _dodge_dir.x * DODGE_SPEED
+		velocity.z = _dodge_dir.z * DODGE_SPEED
+	else:
+		velocity.x = move_toward(velocity.x, dir.x * target_speed, ACCEL * delta * WALK_SPEED)
+		velocity.z = move_toward(velocity.z, dir.z * target_speed, ACCEL * delta * WALK_SPEED)
+
+	if dir.length() > 0.1:
+		var target_yaw := atan2(dir.x, dir.z) + face_offset
+		model.rotation.y = lerp_angle(model.rotation.y, target_yaw, 1.0 - pow(0.0001, delta))
+
+	move_and_slide()
+	_update_animation(dir)
+
+func _update_animation(dir: Vector3) -> void:
+	if anim == null or _action_timer > 0.0:
+		return
+	var planar := Vector2(velocity.x, velocity.z).length()
+	var want := "Idle"
+	if planar > 4.2:
+		want = "Running_A"
+	elif planar > 0.3:
+		want = "Walking_A"
+	if anim.current_animation != want and anim.has_animation(want):
+		anim.play(want, 0.15)

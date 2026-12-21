@@ -1,1 +1,41 @@
-ZXh0ZW5kcyBDYW52YXNMYXllcgojIyDjgr/jg4Pjg4Hmk43kvZxVSe+8iOWcn+WPsO+8ie+8muW3puOCueODhuOCo+ODg+OCr++8i+WPs+ODnOOCv+ODszPjgaTvvIjliaPvvI/pioPvvI/lm57pgb/vvInjgIIKIyMg44K/44OD44OB44K544Kv44Oq44O844Oz44GM44GC44KL55Kw5aKD44Gn44Gu44G/6KGo56S644GZ44KL44CCCiMjIOODnOOCv+ODs+OBryAicGxheWVyIiDjgrDjg6vjg7zjg5fjga4gcGVyZm9ybV8qKCkg44KS55u05o6l5ZG844G244CCCgpjb25zdCBWaXJ0dWFsSm95c3RpY2sgOj0gcHJlbG9hZCgicmVzOi8vc2NyaXB0cy92aXJ0dWFsX2pveXN0aWNrLmdkIikKCmZ1bmMgX3JlYWR5KCkgLT4gdm9pZDoKCXZpc2libGUgPSBEaXNwbGF5U2VydmVyLmlzX3RvdWNoc2NyZWVuX2F2YWlsYWJsZSgpCglpZiBub3QgdmlzaWJsZToKCQlyZXR1cm4KCgl2YXIgcm9vdCA6PSBDb250cm9sLm5ldygpCglyb290LnNldF9hbmNob3JzX3ByZXNldChDb250cm9sLlBSRVNFVF9GVUxMX1JFQ1QpCglyb290Lm1vdXNlX2ZpbHRlciA9IENvbnRyb2wuTU9VU0VfRklMVEVSX0lHTk9SRQoJYWRkX2NoaWxkKHJvb3QpCgoJdmFyIHN0aWNrIDo9IFZpcnR1YWxKb3lzdGljay5uZXcoKQoJc3RpY2suc2V0X2FuY2hvcnNfcHJlc2V0KENvbnRyb2wuUFJFU0VUX0ZVTExfUkVDVCkKCXJvb3QuYWRkX2NoaWxkKHN0aWNrKQoKCV9tYWtlX2J1dHRvbihyb290LCAi5YmjIiwgLTE3NiwgLTE5NiwgLTg4LCAtMTA4LCAicGVyZm9ybV9tZWxlZSIpCglfbWFrZV9idXR0b24ocm9vdCwgIumKgyIsIC04OCwgLTI4NCwgLTE2LCAtMTk2LCAicGVyZm9ybV9yYW5nZWQiKQoJX21ha2VfYnV0dG9uKHJvb3QsICLlm57pgb8iLCAtMjY0LCAtMTYwLCAtMTg0LCAtODgsICJwZXJmb3JtX2RvZGdlIikKCmZ1bmMgX21ha2VfYnV0dG9uKHBhcmVudDogQ29udHJvbCwgbGFiZWw6IFN0cmluZywgbDogZmxvYXQsIHQ6IGZsb2F0LCByOiBmbG9hdCwgYjogZmxvYXQsIG1ldGhvZDogU3RyaW5nKSAtPiB2b2lkOgoJdmFyIGJ0biA6PSBCdXR0b24ubmV3KCkKCWJ0bi50ZXh0ID0gbGFiZWwKCWJ0bi5mb2N1c19tb2RlID0gQ29udHJvbC5GT0NVU19OT05FCglidG4uYW5jaG9yX2xlZnQgPSAxLjAKCWJ0bi5hbmNob3JfdG9wID0gMS4wCglidG4uYW5jaG9yX3JpZ2h0ID0gMS4wCglidG4uYW5jaG9yX2JvdHRvbSA9IDEuMAoJYnRuLm9mZnNldF9sZWZ0ID0gbAoJYnRuLm9mZnNldF90b3AgPSB0CglidG4ub2Zmc2V0X3JpZ2h0ID0gcgoJYnRuLm9mZnNldF9ib3R0b20gPSBiCglidG4ubW9kdWxhdGUgPSBDb2xvcigxLCAxLCAxLCAwLjg1KQoJYnRuLmFkZF90aGVtZV9mb250X3NpemVfb3ZlcnJpZGUoImZvbnRfc2l6ZSIsIDI2KQoJYnRuLmJ1dHRvbl9kb3duLmNvbm5lY3QoZnVuYygpIC0+IHZvaWQ6IGdldF90cmVlKCkuY2FsbF9ncm91cCgicGxheWVyIiwgbWV0aG9kKSkKCXBhcmVudC5hZGRfY2hpbGQoYnRuKQo=
+extends CanvasLayer
+## タッチ操作UI（土台）：左スティック＋右ボタン3つ（剣／銃／回避）。
+## タッチスクリーンがある環境でのみ表示する。
+## ボタンは "player" グループの perform_*() を直接呼ぶ。
+
+const VirtualJoystick := preload("res://scripts/virtual_joystick.gd")
+
+func _ready() -> void:
+	visible = DisplayServer.is_touchscreen_available()
+	if not visible:
+		return
+
+	var root := Control.new()
+	root.set_anchors_preset(Control.PRESET_FULL_RECT)
+	root.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(root)
+
+	var stick := VirtualJoystick.new()
+	stick.set_anchors_preset(Control.PRESET_FULL_RECT)
+	root.add_child(stick)
+
+	_make_button(root, "剣", -176, -196, -88, -108, "perform_melee")
+	_make_button(root, "銃", -88, -284, -16, -196, "perform_ranged")
+	_make_button(root, "回避", -264, -160, -184, -88, "perform_dodge")
+
+func _make_button(parent: Control, label: String, l: float, t: float, r: float, b: float, method: String) -> void:
+	var btn := Button.new()
+	btn.text = label
+	btn.focus_mode = Control.FOCUS_NONE
+	btn.anchor_left = 1.0
+	btn.anchor_top = 1.0
+	btn.anchor_right = 1.0
+	btn.anchor_bottom = 1.0
+	btn.offset_left = l
+	btn.offset_top = t
+	btn.offset_right = r
+	btn.offset_bottom = b
+	btn.modulate = Color(1, 1, 1, 0.85)
+	btn.add_theme_font_size_override("font_size", 26)
+	btn.button_down.connect(func() -> void: get_tree().call_group("player", method))
+	parent.add_child(btn)

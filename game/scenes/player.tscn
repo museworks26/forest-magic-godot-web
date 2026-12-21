@@ -1,1 +1,28 @@
-W2dkX3NjZW5lIGxvYWRfc3RlcHM9NCBmb3JtYXQ9M10KCltleHRfcmVzb3VyY2UgdHlwZT0iU2NyaXB0IiBwYXRoPSJyZXM6Ly9zY3JpcHRzL3BsYXllci5nZCIgaWQ9IjEiXQpbZXh0X3Jlc291cmNlIHR5cGU9IlBhY2tlZFNjZW5lIiBwYXRoPSJyZXM6Ly9hc3NldHMvY2hhcmFjdGVycy9LbmlnaHQuZ2xiIiBpZD0iMiJdCgpbc3ViX3Jlc291cmNlIHR5cGU9IkNhcHN1bGVTaGFwZTNEIiBpZD0iQ2Fwc3VsZV8xIl0KcmFkaXVzID0gMC4zNQpoZWlnaHQgPSAxLjcKCltub2RlIG5hbWU9IlBsYXllciIgdHlwZT0iQ2hhcmFjdGVyQm9keTNEIl0Kc2NyaXB0ID0gRXh0UmVzb3VyY2UoIjEiKQoKW25vZGUgbmFtZT0iQ29sbGlzaW9uU2hhcGUzRCIgdHlwZT0iQ29sbGlzaW9uU2hhcGUzRCIgcGFyZW50PSIuIl0KdHJhbnNmb3JtID0gVHJhbnNmb3JtM0QoMSwgMCwgMCwgMCwgMSwgMCwgMCwgMCwgMSwgMCwgMC44NSwgMCkKc2hhcGUgPSBTdWJSZXNvdXJjZSgiQ2Fwc3VsZV8xIikKCltub2RlIG5hbWU9Ik1vZGVsIiBwYXJlbnQ9Ii4iIGluc3RhbmNlPUV4dFJlc291cmNlKCIyIildCgpbbm9kZSBuYW1lPSJDYW1lcmFQaXZvdCIgdHlwZT0iTm9kZTNEIiBwYXJlbnQ9Ii4iXQp0cmFuc2Zvcm0gPSBUcmFuc2Zvcm0zRCgxLCAwLCAwLCAwLCAxLCAwLCAwLCAwLCAxLCAwLCAxLjcsIDApCnJvdGF0aW9uID0gVmVjdG9yMygtMC41NSwgMCwgMCkKCltub2RlIG5hbWU9IlNwcmluZ0FybTNEIiB0eXBlPSJTcHJpbmdBcm0zRCIgcGFyZW50PSJDYW1lcmFQaXZvdCJdCnNwcmluZ19sZW5ndGggPSA3LjUKbWFyZ2luID0gMC4zCgpbbm9kZSBuYW1lPSJDYW1lcmEzRCIgdHlwZT0iQ2FtZXJhM0QiIHBhcmVudD0iQ2FtZXJhUGl2b3QvU3ByaW5nQXJtM0QiXQpmb3YgPSA1NS4wCg==
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/characters/Knight.glb" id="2"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule_1"]
+radius = 0.35
+height = 1.7
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("Capsule_1")
+
+[node name="Model" parent="." instance=ExtResource("2")]
+
+[node name="CameraPivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+rotation = Vector3(-0.55, 0, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot"]
+spring_length = 7.5
+margin = 0.3
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D"]
+fov = 55.0

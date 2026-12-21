@@ -1,1 +1,62 @@
-ZXh0ZW5kcyBDb250cm9sCiMjIOW3puWNiuWIhueUqOOBruODkOODvOODgeODo+ODq+OCueODhuOCo+ODg+OCr+OAggojIyDop6bjgozjgZ/kvY3nva7jgpLotbfngrnjgavjgrnjg4bjgqPjg4Pjgq/jgYzlh7rjgabjgIHlgJLjgZfjgZ/mlrnlkJHjgpIKIyMgbW92ZV9sZWZ0L3JpZ2h0L2ZvcndhcmQvYmFjayDjga4gSW5wdXQg44Ki44Kv44K344On44Oz5by35bqm44Gr5aSJ5o+b44GZ44KL44CCCgpjb25zdCBSQURJVVMgOj0gNzAuMApjb25zdCBERUFEWk9ORSA6PSAwLjEyCgp2YXIgX3RvdWNoX2lkIDo9IC0xCnZhciBfb3JpZ2luIDo9IFZlY3RvcjIuWkVSTwp2YXIgX2tub2IgOj0gVmVjdG9yMi5aRVJPCnZhciBhY3RpdmUgOj0gZmFsc2UKCmZ1bmMgX3JlYWR5KCkgLT4gdm9pZDoKCW1vdXNlX2ZpbHRlciA9IE1PVVNFX0ZJTFRFUl9JR05PUkUKCmZ1bmMgX2lucHV0KGV2ZW50OiBJbnB1dEV2ZW50KSAtPiB2b2lkOgoJdmFyIHZwIDo9IGdldF92aWV3cG9ydF9yZWN0KCkuc2l6ZQoJaWYgZXZlbnQgaXMgSW5wdXRFdmVudFNjcmVlblRvdWNoOgoJCWlmIGV2ZW50LnByZXNzZWQgYW5kIF90b3VjaF9pZCA9PSAtMSBhbmQgZXZlbnQucG9zaXRpb24ueCA8IHZwLnggKiAwLjUgYW5kIGV2ZW50LnBvc2l0aW9uLnkgPiB2cC55ICogMC4zNToKCQkJX3RvdWNoX2lkID0gZXZlbnQuaW5kZXgKCQkJX29yaWdpbiA9IGV2ZW50LnBvc2l0aW9uCgkJCV9rbm9iID0gZXZlbnQucG9zaXRpb24KCQkJYWN0aXZlID0gdHJ1ZQoJCQlxdWV1ZV9yZWRyYXcoKQoJCWVsaWYgbm90IGV2ZW50LnByZXNzZWQgYW5kIGV2ZW50LmluZGV4ID09IF90b3VjaF9pZDoKCQkJX3JlbGVhc2UoKQoJZWxpZiBldmVudCBpcyBJbnB1dEV2ZW50U2NyZWVuRHJhZyBhbmQgZXZlbnQuaW5kZXggPT0gX3RvdWNoX2lkOgoJCV9rbm9iID0gZXZlbnQucG9zaXRpb24KCQlpZiAoX2tub2IgLSBfb3JpZ2luKS5sZW5ndGgoKSA+IFJBRElVUzoKCQkJX2tub2IgPSBfb3JpZ2luICsgKF9rbm9iIC0gX29yaWdpbikubm9ybWFsaXplZCgpICogUkFESVVTCgkJX2FwcGx5KCkKCQlxdWV1ZV9yZWRyYXcoKQoKZnVuYyBfYXBwbHkoKSAtPiB2b2lkOgoJdmFyIHYgOj0gKF9rbm9iIC0gX29yaWdpbikgLyBSQURJVVMKCWlmIHYubGVuZ3RoKCkgPCBERUFEWk9ORToKCQl2ID0gVmVjdG9yMi5aRVJPCglfYXBwbHlfYWN0aW9uKCJtb3ZlX3JpZ2h0IiwgbWF4KHYueCwgMC4wKSkKCV9hcHBseV9hY3Rpb24oIm1vdmVfbGVmdCIsIG1heCgtdi54LCAwLjApKQoJX2FwcGx5X2FjdGlvbigibW92ZV9iYWNrIiwgbWF4KHYueSwgMC4wKSkKCV9hcHBseV9hY3Rpb24oIm1vdmVfZm9yd2FyZCIsIG1heCgtdi55LCAwLjApKQoKZnVuYyBfYXBwbHlfYWN0aW9uKGFjdGlvbjogU3RyaW5nTmFtZSwgc3RyZW5ndGg6IGZsb2F0KSAtPiB2b2lkOgoJaWYgc3RyZW5ndGggPiAwLjAxOgoJCUlucHV0LmFjdGlvbl9wcmVzcyhhY3Rpb24sIHN0cmVuZ3RoKQoJZWxzZToKCQlJbnB1dC5hY3Rpb25fcmVsZWFzZShhY3Rpb24pCgpmdW5jIF9yZWxlYXNlKCkgLT4gdm9pZDoKCV90b3VjaF9pZCA9IC0xCglhY3RpdmUgPSBmYWxzZQoJZm9yIGEgaW4gWyJtb3ZlX2xlZnQiLCAibW92ZV9yaWdodCIsICJtb3ZlX2ZvcndhcmQiLCAibW92ZV9iYWNrIl06CgkJSW5wdXQuYWN0aW9uX3JlbGVhc2UoYSkKCXF1ZXVlX3JlZHJhdygpCgpmdW5jIF9kcmF3KCkgLT4gdm9pZDoKCWlmIG5vdCBhY3RpdmU6CgkJcmV0dXJuCglkcmF3X2NpcmNsZShfb3JpZ2luLCBSQURJVVMsIENvbG9yKDEsIDEsIDEsIDAuMTUpKQoJZHJhd19hcmMoX29yaWdpbiwgUkFESVVTLCAwLCBUQVUsIDQ4LCBDb2xvcigxLCAxLCAxLCAwLjUpLCAzLjApCglkcmF3X2NpcmNsZShfa25vYiwgMzAuMCwgQ29sb3IoMSwgMSwgMSwgMC4zNSkpCg==
+extends Control
+## 左半分用のバーチャルスティック。
+## 触れた位置を起点にスティックが出て、倒した方向を
+## move_left/right/forward/back の Input アクション強度に変換する。
+
+const RADIUS := 70.0
+const DEADZONE := 0.12
+
+var _touch_id := -1
+var _origin := Vector2.ZERO
+var _knob := Vector2.ZERO
+var active := false
+
+func _ready() -> void:
+	mouse_filter = MOUSE_FILTER_IGNORE
+
+func _input(event: InputEvent) -> void:
+	var vp := get_viewport_rect().size
+	if event is InputEventScreenTouch:
+		if event.pressed and _touch_id == -1 and event.position.x < vp.x * 0.5 and event.position.y > vp.y * 0.35:
+			_touch_id = event.index
+			_origin = event.position
+			_knob = event.position
+			active = true
+			queue_redraw()
+		elif not event.pressed and event.index == _touch_id:
+			_release()
+	elif event is InputEventScreenDrag and event.index == _touch_id:
+		_knob = event.position
+		if (_knob - _origin).length() > RADIUS:
+			_knob = _origin + (_knob - _origin).normalized() * RADIUS
+		_apply()
+		queue_redraw()
+
+func _apply() -> void:
+	var v := (_knob - _origin) / RADIUS
+	if v.length() < DEADZONE:
+		v = Vector2.ZERO
+	_apply_action("move_right", max(v.x, 0.0))
+	_apply_action("move_left", max(-v.x, 0.0))
+	_apply_action("move_back", max(v.y, 0.0))
+	_apply_action("move_forward", max(-v.y, 0.0))
+
+func _apply_action(action: StringName, strength: float) -> void:
+	if strength > 0.01:
+		Input.action_press(action, strength)
+	else:
+		Input.action_release(action)
+
+func _release() -> void:
+	_touch_id = -1
+	active = false
+	for a in ["move_left", "move_right", "move_forward", "move_back"]:
+		Input.action_release(a)
+	queue_redraw()
+
+func _draw() -> void:
+	if not active:
+		return
+	draw_circle(_origin, RADIUS, Color(1, 1, 1, 0.15))
+	draw_arc(_origin, RADIUS, 0, TAU, 48, Color(1, 1, 1, 0.5), 3.0)
+	draw_circle(_knob, 30.0, Color(1, 1, 1, 0.35))

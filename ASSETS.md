@@ -1,1 +1,40 @@
-IyDkvb/nlKjntKDmnZDkuIDopqfvvIjlh7rlhbjjg7vjg6njgqTjgrvjg7PjgrnvvIkKCuOBmeOBueOBpiBDQzDvvIhDcmVhdGl2ZSBDb21tb25zIFplcm/vvInjgafjgIHllYbnlKjliKnnlKjjg7vmlLnlpInjg7vlho3phY3luIPlj6/jgIHjgq/jg6zjgrjjg4Pjg4jku7vmhI/jgIIK5ZCE44OR44OD44Kv5ZCM5qKx44GuIExJQ0VOU0Ug44OV44Kh44Kk44Or44KS5a6f54mp56K66KqN5riI44G/77yIMjAyNi0xMi0yMe+8ieOAggoKIyMgMS4gS2F5S2l0IENoYXJhY3RlciBQYWNrOiBBZHZlbnR1cmVycyAxLjDvvIjjg5fjg6zjgqTjg6Tjg7zvvIkKLSDlhoXlrrk6IEtuaWdodC5nbGIgLyBNYWdlLmdsYu+8iOmqqOagvO+8i+OCouODi+ODoeODvOOCt+ODp+ODs+e0hDcw56iu44KS5YaF6JS177yaCiAgSWRsZeOAgVdhbGtpbmdfQS9CL0PjgIFSdW5uaW5nX0EvQuOAgTFIX01lbGVlX0F0dGFja18q44CBMUhfUmFuZ2VkX1Nob29044CBCiAgRG9kZ2VfKuOAgUhpdF8q44CBRGVhdGhfKiDjgarjganvvInjgIHliaMgc3dvcmRfMWhhbmRlZC5nbHRmCi0g5Ye65YW4OiBodHRwczovL2dpdGh1Yi5jb20vS2F5S2l0LUdhbWUtQXNzZXRzL0theUtpdC1DaGFyYWN0ZXItUGFjay1BZHZlbnR1cmVzLTEuMAogIO+8iOS9nOiAhSBLYXkgTG91c2JlcmcgLyBrYXlsb3VzYmVyZy5jb23vvIkKLSDjg6njgqTjgrvjg7Pjgrk6IENDMCDigJQg44OR44OD44Kv5ZCM5qKxIGBMSUNFTlNFLnR4dGAg44Gn56K66KqNCiAg77yI5Y+W5b6X5o6n44GIOiBgYXNzZXRzLXNyYy9rYXlraXQvTElDRU5TRS1hZHZlbnR1cmVzLnR4dGDvvIkKLSDlj5blvpfmlrnms5U6IEdpdEh1YiDjga4gcmF3IOODleOCoeOCpOODq+OCkuWAi+WIpeOBqyBIVFRQUyDjg4Djgqbjg7Pjg63jg7zjg4kKLSDphY3nva46IGBnYW1lL2Fzc2V0cy9jaGFyYWN0ZXJzL2DjgIFgZ2FtZS9hc3NldHMvd2VhcG9ucy9gCgojIyAyLiBLYXlLaXQgQ2hhcmFjdGVyIFBhY2s6IFNrZWxldG9ucyAxLjDvvIjmlbXvvIkKLSDlhoXlrrk6IFNrZWxldG9uX1dhcnJpb3IgLyBTa2VsZXRvbl9NaW5pb24gLyBTa2VsZXRvbl9NYWdlIC8gU2tlbGV0b25fUm9ndWUg44Gu5ZCEIC5nbGIKICDvvIjmranooYzjg7vmlLvmkoPjg7vooqvlvL7jg7vmrbvkuqHjg7vjgrnjg53jg7zjg7PnrYnjga7jgqLjg4vjg6Hjg7zjgrfjg6fjg7PlhoXolLXvvIkKLSDlh7rlhbg6IGh0dHBzOi8vZ2l0aHViLmNvbS9LYXlLaXQtR2FtZS1Bc3NldHMvS2F5S2l0LUNoYXJhY3Rlci1QYWNrLVNrZWxldG9ucy0xLjAKICDvvIjkvZzogIUgS2F5IExvdXNiZXJnIC8ga2F5bG91c2JlcmcuY29t77yJCi0g44Op44Kk44K744Oz44K5OiBDQzAg4oCUIOODkeODg+OCr+WQjOaisSBgTElDRU5TRS50eHRgIOOBp+eiuuiqjQogIO+8iOWPluW+l+aOp+OBiDogYGFzc2V0cy1zcmMva2F5a2l0L0xJQ0VOU0Utc2tlbGV0b25zLnR4dGDvvIkKLSDlj5blvpfmlrnms5U6IEdpdEh1YiDjga4gcmF3IOODleOCoeOCpOODq+OCkuWAi+WIpeOBqyBIVFRQUyDjg4Djgqbjg7Pjg63jg7zjg4kKLSDphY3nva46IGBnYW1lL2Fzc2V0cy9lbmVtaWVzL2DvvIjlnJ/lj7Djgafjga8gU2tlbGV0b25fTWluaW9uIOOCkuS9v+eUqO+8iQoKIyMgMy4gS2VubmV5IE5hdHVyZSBLaXQgMi4x77yI5qOu44O76Ieq54S244Gu5bCP54mp77yJCi0g5YaF5a65OiDmnKjjg7vlsqnjg7vjgq3jg47jgrPjg7vojYnoirHjg7vliIfjgormoKrjg7vkuLjlpKrjgarjganlhagzMjnngrnjga7jgYbjgaEyMOeCueOCkuaOoeeUqAotIOWHuuWFuDogaHR0cHM6Ly9rZW5uZXkubmwvYXNzZXRzL25hdHVyZS1raXQg77yI5L2c6ICFIEtlbm5leSAvIGtlbm5leS5ubO+8iQotIOWFrOW8j+OCouODvOOCq+OCpOODljogaHR0cHM6Ly9rZW5uZXkubmwvbWVkaWEvcGFnZXMvYXNzZXRzL25hdHVyZS1raXQvMzdhYzM4YTM3Yi0xNjc3Njk4OTM5L2tlbm5leV9uYXR1cmUta2l0LnppcAogIC0gU0hBLTI1NjogZmE3OTc0YTBkMzQyYmZlNjNjMzg2NjRiYTlmOGVjMWE0YWFiOGVhMjVmMDk5YmRjNTY4NzBlMzM1ODhjNGQ5ZO+8iOeFp+WQiOa4iOOBv++8iQotIOODqeOCpOOCu+ODs+OCuTogQ0MwIOKAlCDjg5Hjg4Pjgq/lkIzmorEgYExpY2Vuc2UudHh0YCDjgafnorroqo0KICDvvIjlj5blvpfmjqfjgYg6IGBhc3NldHMtc3JjL2tlbm5leS1uYXR1cmUvTGljZW5zZS50eHRg77yJCi0g6YWN572uOiBgZ2FtZS9hc3NldHMvbmF0dXJlL2DvvIjlhajjg6Ljg4fjg6vmjqfjgYjjga8gYGFzc2V0cy1zcmMva2VubmV5LW5hdHVyZS9tb2RlbHMvYCDjgasyODDngrnvvIkKCiMjIOS9v+OBo+OBpuOBhOOBquOBhOOCguOBrgotIOODqeOCpOOCu+ODs+OCueS4jeaYjuODu+acieaWmeOBrue0oOadkOOBr+S4gOWIh+S9v+eUqOOBl+OBpuOBhOOBquOBhOOAggotIGBhc3NldHMtc3JjL2theWtpdC1hZHZlbnR1cmVzL2Ag44GoIGBhc3NldHMtc3JjL2theWtpdC1za2VsZXRvbnMvYCDjga/oqr/mn7vmmYLjga4KICBnaXQg44Kv44Ot44O844Oz5o6n44GI77yI44OX44Ot44K444Kn44Kv44OI44GL44KJ44Gv5Y+C54Wn44GX44Gm44GE44Gq44GE44CC44Oi44OH44Or5pys5L2T44Gv5LiK6KiY44GuCiAgcmF3IOODgOOCpuODs+ODreODvOODieeJiOOCkuS9v+eUqO+8ieOAggo=
+# 使用素材一覧（出典・ライセンス）
+
+すべて CC0（Creative Commons Zero）で、商用利用・改変・再配布可、クレジット任意。
+各パック同梱の LICENSE ファイルを実物確認済み（2026-12-21）。
+
+## 1. KayKit Character Pack: Adventurers 1.0（プレイヤー）
+- 内容: Knight.glb / Mage.glb（骨格＋アニメーション約70種を内蔵：
+  Idle、Walking_A/B/C、Running_A/B、1H_Melee_Attack_*、1H_Ranged_Shoot、
+  Dodge_*、Hit_*、Death_* など）、剣 sword_1handed.gltf
+- 出典: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0
+  （作者 Kay Lousberg / kaylousberg.com）
+- ライセンス: CC0 — パック同梱 `LICENSE.txt` で確認
+  （取得控え: `assets-src/kaykit/LICENSE-adventures.txt`）
+- 取得方法: GitHub の raw ファイルを個別に HTTPS ダウンロード
+- 配置: `game/assets/characters/`、`game/assets/weapons/`
+
+## 2. KayKit Character Pack: Skeletons 1.0（敵）
+- 内容: Skeleton_Warrior / Skeleton_Minion / Skeleton_Mage / Skeleton_Rogue の各 .glb
+  （歩行・攻撃・被弾・死亡・スポーン等のアニメーション内蔵）
+- 出典: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0
+  （作者 Kay Lousberg / kaylousberg.com）
+- ライセンス: CC0 — パック同梱 `LICENSE.txt` で確認
+  （取得控え: `assets-src/kaykit/LICENSE-skeletons.txt`）
+- 取得方法: GitHub の raw ファイルを個別に HTTPS ダウンロード
+- 配置: `game/assets/enemies/`（土台では Skeleton_Minion を使用）
+
+## 3. Kenney Nature Kit 2.1（森・自然の小物）
+- 内容: 木・岩・キノコ・草花・切り株・丸太など全329点のうち20点を採用
+- 出典: https://kenney.nl/assets/nature-kit （作者 Kenney / kenney.nl）
+- 公式アーカイブ: https://kenney.nl/media/pages/assets/nature-kit/37ac38a37b-1677698939/kenney_nature-kit.zip
+  - SHA-256: fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d（照合済み）
+- ライセンス: CC0 — パック同梱 `License.txt` で確認
+  （取得控え: `assets-src/kenney-nature/License.txt`）
+- 配置: `game/assets/nature/`（全モデル控えは `assets-src/kenney-nature/models/` に280点）
+
+## 使っていないもの
+- ライセンス不明・有料の素材は一切使用していない。
+- `assets-src/kaykit-adventures/` と `assets-src/kaykit-skeletons/` は調査時の
+  git クローン控え（プロジェクトからは参照していない。モデル本体は上記の
+  raw ダウンロード版を使用）。

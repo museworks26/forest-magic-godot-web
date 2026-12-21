@@ -1,1 +1,17 @@
-W2dkX3NjZW5lIGxvYWRfc3RlcHM9NCBmb3JtYXQ9M10KCltleHRfcmVzb3VyY2UgdHlwZT0iU2NyaXB0IiBwYXRoPSJyZXM6Ly9zY3JpcHRzL2VuZW15LmdkIiBpZD0iMSJdCltleHRfcmVzb3VyY2UgdHlwZT0iUGFja2VkU2NlbmUiIHBhdGg9InJlczovL2Fzc2V0cy9lbmVtaWVzL1NrZWxldG9uX01pbmlvbi5nbGIiIGlkPSIyIl0KCltzdWJfcmVzb3VyY2UgdHlwZT0iQ2Fwc3VsZVNoYXBlM0QiIGlkPSJDYXBzdWxlXzEiXQpyYWRpdXMgPSAwLjM1CmhlaWdodCA9IDEuNgoKW25vZGUgbmFtZT0iRW5lbXkiIHR5cGU9IkNoYXJhY3RlckJvZHkzRCJdCnNjcmlwdCA9IEV4dFJlc291cmNlKCIxIikKCltub2RlIG5hbWU9IkNvbGxpc2lvblNoYXBlM0QiIHR5cGU9IkNvbGxpc2lvblNoYXBlM0QiIHBhcmVudD0iLiJdCnRyYW5zZm9ybSA9IFRyYW5zZm9ybTNEKDEsIDAsIDAsIDAsIDEsIDAsIDAsIDAsIDEsIDAsIDAuOCwgMCkKc2hhcGUgPSBTdWJSZXNvdXJjZSgiQ2Fwc3VsZV8xIikKCltub2RlIG5hbWU9Ik1vZGVsIiBwYXJlbnQ9Ii4iIGluc3RhbmNlPUV4dFJlc291cmNlKCIyIildCg==
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemy.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/enemies/Skeleton_Minion.glb" id="2"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule_1"]
+radius = 0.35
+height = 1.6
+
+[node name="Enemy" type="CharacterBody3D"]
+script = ExtResource("1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("Capsule_1")
+
+[node name="Model" parent="." instance=ExtResource("2")]
